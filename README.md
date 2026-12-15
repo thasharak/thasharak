@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:0b1020,50:4f6bff,100:00c2ff&text=Hasini%20Thashara%20Kulathunga&fontSize=44&fontColor=ffffff&fontAlignY=42&animation=twinkling&desc=Software%20Engineering%20Undergraduate%20%E2%80%A2%20Full-Stack%20%26%20Mobile%20Developer&descSize=17&descAlignY=64&descColor=cfe3ff" alt="Hasini Thashara Kulathunga" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=header&height=240&color=0:0b1020,50:4f6bff,100:00c2ff&text=Hasini%20Thashara%20Kulathunga&fontSize=42&fontColor=ffffff&fontAlignY=40" alt="Hasini Thashara Kulathunga" />
+
+**Software Engineering Undergraduate · Full-Stack & Mobile Developer**
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=7EE0FF&center=true&vCenter=true&width=760&height=50&lines=%3E+Full-Stack+Developer;%3E+Flutter+%26+Firebase+Builder;%3E+React+%7C+Node.js+%7C+Laravel;%3E+Secure+Role-Based+Systems;%3E+Seeking+a+Software+Engineering+Internship" alt="Typing animation" /></a>
 
@@ -129,9 +131,9 @@ Database-driven desktop inventory app with CRUD, search and database integration
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=thasharak&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&rank_icon=github" alt="GitHub stats" />
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thasharak&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=thasharak&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak" />
+<br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thasharak&theme=react-dark&hide_border=true&bg_color=0d1117&color=7ee0ff&line=4f6bff&point=ffffff&area=true&area_color=4f6bff" alt="Contribution graph" />
+<img src="https://streak-stats.demolab.com/?user=thasharak&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
 
 </div>
 
@@ -149,6 +151,6 @@ Database-driven desktop inventory app with CRUD, search and database integration
 
 <a href="mailto:hasini.bsc.se05@edu.lnbti.lk"><img src="https://img.shields.io/badge/Say%20Hello-hasini.bsc.se05%40edu.lnbti.lk-4f6bff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0b1020,50:4f6bff,100:00c2ff&section=footer&animation=twinkling" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0b1020,50:4f6bff,100:00c2ff" alt="footer" />
 
 </div>
